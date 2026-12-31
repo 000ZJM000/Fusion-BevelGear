@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "R. Marchese / BevelPair V2",
+  "description": {
+    "": "可调轴交角 · 直锥齿轮副 V2（混合设计）。支持轴交角、变位、侧隙和齿根圆角。"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
